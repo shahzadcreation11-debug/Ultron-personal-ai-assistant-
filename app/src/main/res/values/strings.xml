@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ultron, Personal AI Assistant</string>
+    <string name="cd_open_drawer">Open navigation menu</string>
+    <string name="cd_toggle_autospeak">Toggle auto-speak voice output</string>
+    <string name="cd_ultron_orb">ULTRON animated reactor core</string>
+    <string name="cd_attach_file">Attach photo or file</string>
+    <string name="cd_voice_input">Start bilingual voice input</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_switch_camera">Switch front or back camera</string>
+    <string name="cd_video_settings">Open video settings</string>
+    <string name="firebase_ai_notice">Sample AI response — Firebase AI Logic is disabled. Enable Firebase to connect live Gemini AI.</string>
+    <string name="nav_ultron">ULTRON</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_photo_ai">Photo AI</string>
+    <string name="nav_video">Video</string>
+    <string name="accessibility_service_desc">Enables ULTRON hands-free multi-step automation such as playing the latest YouTube video, liking, subscribing, skipping ads, and scrolling when commanded by voice.</string>
+</resources>

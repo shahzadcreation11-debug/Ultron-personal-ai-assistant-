@@ -1,0 +1,6 @@
+{
+  "name": "Ultron, Personal AI Assistant",
+  "description": "Bilingual AI personal assistant by Shahzad with animated Ultron reactor orb, voice input/output, live camera vision, phone apps control center, Artificial AI Photo Studio, ATN Video Generator, and long-term memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
